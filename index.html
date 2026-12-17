@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffe9ef">
+<title>Feliz 15, Thali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Quicksand:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="gate">
+  <img class="fl" src="img/sheart.png" style="left:8%;top:12%;--d:0s" alt="">
+  <img class="fl" src="img/star.png" style="right:10%;top:10%;--d:.6s" alt="">
+  <img class="fl" src="img/bow.png" style="left:12%;bottom:12%;--d:1.2s" alt="">
+  <img class="fl" src="img/planet.png" style="right:9%;bottom:14%;--d:.3s" alt="">
+  <p class="caveat">Thali, esto es para ti…</p>
+  <button id="open" class="env-btn" aria-label="Abrir tu regalo">
+    <img src="img/env.png" alt="">
+    <span>Toca para abrir</span>
+  </button>
+</section>
+
+<main id="site" hidden>
+
+<section class="hero">
+  <img class="happy" src="img/happy.png" alt="Happy">
+  <div class="big">
+    <img id="n1" src="img/n1.png" alt="1">
+    <img id="n5" src="img/n5.png" alt="5">
+  </div>
+  <img class="bd" src="img/bday.png" alt="Birthday">
+  <h1>Feliz cumple, Thali</h1>
+  <p class="sub">Quince años de la persona más linda que conozco.</p>
+  <img class="stk" src="img/partycat.png" style="left:3%;top:46%;width:clamp(90px,16vw,200px);--r:-8deg" alt="">
+  <img class="stk" src="img/dachs.png" style="right:3%;top:50%;width:clamp(80px,13vw,160px);--r:8deg" alt="">
+  <img class="stk" src="img/heart1.png" style="left:18%;top:8%;width:clamp(40px,7vw,90px);--r:-12deg" alt="">
+  <img class="stk" src="img/star.png" style="right:17%;top:30%;width:clamp(40px,7vw,90px);--r:14deg" alt="">
+  <a class="scroll" href="#carta">sigue bajando ↓</a>
+</section>
+
+<section id="carta" class="letter-wrap">
+  <img class="stk" src="img/note.png" style="left:4%;top:-40px;width:clamp(100px,16vw,170px);--r:-6deg" alt="">
+  <article class="letter">
+    <h2>Para Thali, con todo mi cariño</h2>
+    <p id="typed" aria-live="polite"></p>
+    <p class="sign">Tu amigo que te quiere mucho</p>
+  </article>
+  <img class="stk" src="img/catshug.png" style="right:3%;bottom:-60px;width:clamp(110px,18vw,210px);--r:5deg" alt="">
+</section>
+
+<section class="gallery">
+  <h2>Nuestros momentos</h2>
+  <p class="hint">Toca una foto para verla grande</p>
+  <div class="polas">
+    <figure style="--r:-4deg"><img src="img/p2.jpg" alt="Corazón con las manos"><figcaption>Tú y yo, un corazón</figcaption></figure>
+    <figure style="--r:3deg"><img src="img/p1.jpg" alt="Pulgares sonrientes"><figcaption>Siempre sonriendo</figcaption></figure>
+    <figure style="--r:-2deg"><img src="img/p5.jpg" alt="Thali vaquera"><figcaption>La vaquera más linda</figcaption></figure>
+    <figure style="--r:5deg"><img src="img/p6.jpg" alt="Miradas con LOVE"><figcaption>Mirada que dice todo</figcaption></figure>
+    <figure style="--r:-5deg"><img src="img/p4.jpg" alt="Thali con sombrero"><figcaption>Estilo de película</figcaption></figure>
+    <figure style="--r:2deg"><img src="img/p3.jpg" alt="Ojo de Thali"><figcaption>Estos ojos</figcaption></figure>
+  </div>
+  <img class="stk" src="img/monkey.png" style="right:2%;top:30px;width:clamp(70px,11vw,130px);--r:6deg" alt="">
+</section>
+
+<section class="reasons">
+  <h2>15 razones por las que te quiero</h2>
+  <p class="hint">Toca cada corazón</p>
+  <div id="cards"></div>
+</section>
+
+<section class="wish">
+  <img class="stk" src="img/cathat.png" style="left:5%;bottom:10%;width:clamp(80px,13vw,150px);--r:-5deg" alt="">
+  <img class="stk" src="img/teddy.png" style="right:5%;bottom:8%;width:clamp(80px,12vw,140px);--r:5deg" alt="">
+  <h2>Pide un deseo</h2>
+  <p>Cierra los ojos, piensa en algo bonito y toca el pastel.</p>
+  <button id="cake" aria-label="Soplar la vela">
+    <span class="flame" id="flame"></span>
+    <span class="candle"></span>
+    <span class="cake-top"></span>
+    <span class="cake-bot"></span>
+  </button>
+  <p id="wishmsg" class="caveat"></p>
+</section>
+
+<footer>
+  <img src="img/creamcat.png" alt="" class="stk" style="position:static;width:110px;--r:0deg">
+  <p>Feliz 15, Thali. Que este año sea tan lindo como tú.</p>
+  <button id="again" class="btn">Más corazones</button>
+</footer>
+</main>
+
+<div id="lb" hidden><img alt=""></div>
+<canvas id="fx"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
